@@ -148,6 +148,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-on-robust-multi-agent-topology-design-has-been-accepted-to-neurips-2026",
           title: 'Our paper on Robust Multi-Agent Topology Design has been accepted to NeurIPS 2026....',
           description: "",
+          section: "News",},{id: "news-our-paper-on-steering-of-multilingual-language-model-has-been-accepted-to-aaai-2027",
+          title: 'Our paper on Steering of Multilingual Language Model has been accepted to AAAI...',
+          description: "",
           section: "News",},{
         id: 'social-dblp',
         title: 'DBLP',
