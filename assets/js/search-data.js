@@ -151,6 +151,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-on-steering-of-multilingual-language-model-has-been-accepted-to-aaai-2027",
           title: 'Our paper on Steering of Multilingual Language Model has been accepted to AAAI...',
           description: "",
+          section: "News",},{id: "news-our-paper-on-self-evolving-memory-consolidation-has-been-accepted-to-iclr-2027",
+          title: 'Our paper on Self-evolving Memory Consolidation has been accepted to ICLR 2027.',
+          description: "",
           section: "News",},{
         id: 'social-dblp',
         title: 'DBLP',
